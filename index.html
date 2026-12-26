@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#030304" />
+    <meta
+      name="description"
+      content="An animated, sparkling Stargazer lily bouquet made just for you."
+    />
+    <title>A Bouquet Made Just for You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="gift" id="gift">
+      <canvas
+        class="bouquet-canvas"
+        id="bouquetCanvas"
+        aria-label="Three-dimensional sparkling bouquet of Stargazer lilies with butterflies"
+      ></canvas>
+
+      <header class="greeting">
+        <p class="greeting-kicker">A little something beautiful</p>
+        <h1>Just For You <span aria-hidden="true">♡</span></h1>
+        <p class="greeting-subtitle">A little bouquet made with love.</p>
+      </header>
+
+      <p class="gesture-hint" id="gestureHint" aria-hidden="true">Move to explore · drag to turn</p>
+      <button class="surprise-button" id="surpriseButton" type="button" aria-controls="messageCard" aria-expanded="false">
+        Open Your Little Surprise <span aria-hidden="true">↗</span>
+      </button>
+
+      <div class="apology-prompt">
+        <p class="love-line" aria-label="I love you">I LOVE YOU</p>
+        <button class="apology-button" id="apologyButton" type="button" aria-label="A Little Apology ♡" aria-controls="apologyCard" aria-expanded="false">
+          A Little Apology <span aria-hidden="true">♡</span>
+        </button>
+      </div>
+
+      <p class="webgl-message" id="webglMessage" role="status" hidden>
+        This bouquet needs WebGL. Try opening the page in an up-to-date browser with hardware acceleration enabled.
+      </p>
+
+      <section
+        class="message-overlay"
+        id="messageOverlay"
+        aria-hidden="true"
+      >
+        <article class="message-card" id="messageCard" role="dialog" aria-modal="true" aria-labelledby="messageTitle">
+          <button class="close-button" id="closeButton" type="button" aria-label="Close personalized message">×</button>
+          <span class="card-star" aria-hidden="true">✦</span>
+          <p class="message-kicker">A note for you</p>
+          <h2 id="messageTitle">You make ordinary moments feel magical.</h2>
+          <p class="personal-message" id="personalMessage">
+            Whenever I think of you, I find a little more warmth in the world.
+            This bouquet is only a small reminder of how deeply you are appreciated,
+            admired, and loved.
+          </p>
+          <p class="message-signoff" id="messageSignoff">With all my love ♡</p>
+          <button class="replay-button" id="replayButton" type="button">
+            <span aria-hidden="true">↻</span> Let the flowers bloom again
+          </button>
+        </article>
+      </section>
+
+      <section class="message-overlay apology-overlay" id="apologyOverlay" aria-hidden="true">
+        <article class="apology-card" id="apologyCard" role="dialog" aria-modal="true" aria-labelledby="apologyTitle">
+          <button class="close-button apology-close" id="closeApologyButton" type="button" aria-label="Close apology message">×</button>
+          <div class="heart-field" aria-hidden="true">
+            <span class="floating-heart heart-one">♡</span>
+            <span class="floating-heart heart-two">♡</span>
+            <span class="floating-heart heart-three">♡</span>
+            <span class="apology-sparkle sparkle-one">✦</span>
+            <span class="apology-sparkle sparkle-two">✦</span>
+            <span class="apology-sparkle sparkle-three">✧</span>
+          </div>
+          <p class="apology-kicker">A note from my heart</p>
+          <h2 id="apologyTitle">A little apology</h2>
+          <p class="apology-copy">I'm really sorry for the times I've hurt you, made you upset, or made you feel anything less than loved. I know that sometimes I make mistakes, and I might not always find the right words to express what I feel, but please know that you mean so much</p>
+          <p class="apology-final">You are my favourite person. Always. ❤️</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
